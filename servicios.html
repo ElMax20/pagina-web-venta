@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechNova - Servicios</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+	<div class="container nav-container">
+		<a class="logo" href="index.html">TechNova</a>
+		<button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+		<nav class="site-nav" data-nav>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a class="active" href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+				<li><a id="auth-link" href="login.html">Login</a></li>
+				<li><a id="cart-link" class="cart-link" href="carrito.html" hidden>🛒 <span id="cart-count">0</span></a></li>
+				<li><button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">🌓</button></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<main class="container">
+	<section class="page-header">
+		<h1>Servicios</h1>
+		<p>Soluciones integrales para equipos de cómputo en tu hogar o empresa.</p>
+	</section>
+
+	<section class="grid cards services">
+		<article class="card">
+			<h3>Armado personalizado</h3>
+			<p>Diseñamos tu PC a la medida: gaming, edición, oficina o estudio.</p>
+			<p class="price">Desde $49</p>
+		</article>
+		<article class="card">
+			<h3>Mantenimiento y limpieza</h3>
+			<p>Puesta a punto: limpieza profunda, cambio de pasta térmica y test.</p>
+			<p class="price">Desde $29</p>
+		</article>
+		<article class="card">
+			<h3>Actualización de hardware</h3>
+			<p>Mejoramos RAM, almacenamiento, GPU y fuentes con asesoría.</p>
+			<p class="price">Mano de obra $25</p>
+		</article>
+		<article class="card">
+			<h3>Soporte a empresas</h3>
+			<p>Contratos de soporte, inventario y reposición de equipos.</p>
+			<p class="price">Planes a medida</p>
+		</article>
+	</section>
+</main>
+
+<footer class="site-footer">
+	<div class="container footer-grid">
+		<div>
+			<h4>TechNova</h4>
+			<p>Tu partner en tecnología. Garantía y soporte en todos nuestros equipos.</p>
+		</div>
+		<div>
+			<h4>Enlaces</h4>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</div>
+		<div>
+			<h4>Contacto</h4>
+			<ul class="contact-list">
+				<li>+593 99 999 9999</li>
+				<li>ventas@technova.com</li>
+				<li>Quito, Ecuador</li>
+			</ul>
+		</div>
+	</div>
+	<div class="container small">© <span id="year"></span> TechNova. Todos los derechos reservados.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
+

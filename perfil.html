@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechNova - Panel de usuario</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+	<div class="container nav-container">
+		<a class="logo" href="index.html">TechNova</a>
+		<button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+		<nav class="site-nav" data-nav>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+				<li><a id="auth-link" href="login.html">Login</a></li>
+				<li><a id="cart-link" class="cart-link" href="carrito.html" hidden>🛒 <span id="cart-count">0</span></a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<main class="container">
+	<section class="page-header">
+		<h1>Panel de usuario</h1>
+		<p>Bienvenido, <strong id="profile-username">usuario</strong>.</p>
+	</section>
+
+	<section class="grid">
+		<article class="card">
+			<h3>Mi cuenta</h3>
+			<ul class="contact-list">
+				<li>Usuario: <span id="detail-username">admin</span></li>
+				<li>Rol: Administrador</li>
+			</ul>
+			<form id="profile-form" class="form-card" style="margin-top:10px" novalidate>
+				<div class="form-group">
+					<label for="pf-name">Nombre</label>
+					<input id="pf-name" name="name" type="text" placeholder="Tu nombre">
+					<small class="error" data-error-for="pf-name"></small>
+				</div>
+				<div class="form-group">
+					<label for="pf-email">Correo</label>
+					<input id="pf-email" name="email" type="email" placeholder="tu@email.com">
+					<small class="error" data-error-for="pf-email"></small>
+				</div>
+				<div class="form-group">
+					<label for="pf-phone">Teléfono</label>
+					<input id="pf-phone" name="phone" type="tel" placeholder="099 000 0000">
+					<small class="error" data-error-for="pf-phone"></small>
+				</div>
+				<button class="btn btn-primary" type="submit">Guardar</button>
+				<small class="success" id="pf-success" hidden>Datos guardados.</small>
+			</form>
+			<button class="btn" id="logout-btn" style="margin-top:10px">Cerrar sesión</button>
+		</article>
+		<article class="card">
+			<h3>Accesos rápidos</h3>
+			<ul class="contact-list">
+				<li><a href="index.html">Ver tienda</a></li>
+				<li><a href="productos.html">Gestión de productos</a></li>
+				<li><a href="pedidos.html">Pedidos</a></li>
+				<li><a href="estadisticas.html">Estadísticas</a></li>
+			</ul>
+		</article>
+		<article class="card">
+			<h3>CPanel (demo)</h3>
+			<p>Controles de administración de ejemplo:</p>
+			<div style="display:grid;gap:8px;grid-template-columns:repeat(2,1fr)">
+				<button class="btn">Añadir producto</button>
+				<button class="btn">Editar producto</button>
+				<button class="btn">Ver pedidos</button>
+				<button class="btn">Reportes</button>
+			</div>
+		</article>
+	</section>
+</main>
+
+<footer class="site-footer">
+	<div class="container footer-grid">
+		<div>
+			<h4>TechNova</h4>
+			<p>Tu partner en tecnología. Garantía y soporte en todos nuestros equipos.</p>
+		</div>
+		<div>
+			<h4>Enlaces</h4>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</div>
+		<div>
+			<h4>Contacto</h4>
+			<ul class="contact-list">
+				<li>+593 99 999 9999</li>
+				<li>ventas@technova.com</li>
+				<li>Quito, Ecuador</li>
+			</ul>
+		</div>
+	</div>
+	<div class="container small">© <span id="year"></span> TechNova. Todos los derechos reservados.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
+

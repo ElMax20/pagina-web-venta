@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechNova - Iniciar sesión</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+	<div class="container nav-container">
+		<a class="logo" href="index.html">TechNova</a>
+		<button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+		<nav class="site-nav" data-nav>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+				<li><a id="auth-link" href="login.html">Login</a></li>
+				<li><a id="cart-link" class="cart-link" href="carrito.html" hidden>🛒 <span id="cart-count">0</span></a></li>
+				<li><button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">🌓</button></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<main class="container">
+	<section class="page-header">
+		<h1>Iniciar sesión</h1>
+		<p>Accede al panel de usuario.</p>
+	</section>
+
+	<section class="contact">
+		<form id="login-form" class="form-card" novalidate>
+			<div class="form-group">
+				<label for="username">Usuario</label>
+				<input id="username" name="username" type="text" required>
+				<small class="error" data-error-for="username"></small>
+			</div>
+			<div class="form-group">
+				<label for="password">Contraseña</label>
+				<input id="password" name="password" type="password" required>
+				<small class="error" data-error-for="password"></small>
+			</div>
+			<button class="btn btn-primary" type="submit">Entrar</button>
+			<p class="success" id="login-success" hidden>Ingreso exitoso. Redirigiendo…</p>
+		</form>
+		<div class="contact-side"></div>
+	</section>
+</main>
+
+<footer class="site-footer">
+	<div class="container footer-grid">
+		<div>
+			<h4>TechNova</h4>
+			<p>Tu partner en tecnología. Garantía y soporte en todos nuestros equipos.</p>
+		</div>
+		<div>
+			<h4>Enlaces</h4>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</div>
+		<div>
+			<h4>Contacto</h4>
+			<ul class="contact-list">
+				<li>+593 99 999 9999</li>
+				<li>ventas@technova.com</li>
+				<li>Quito, Ecuador</li>
+			</ul>
+		</div>
+	</div>
+	<div class="container small">© <span id="year"></span> TechNova. Todos los derechos reservados.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
+

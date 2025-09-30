@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechNova - Inicio</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+	<div class="container nav-container">
+		<a class="logo" href="index.html">TechNova</a>
+		<button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+		<nav class="site-nav" data-nav>
+			<ul>
+				<li><a class="active" href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+				<li><a id="auth-link" href="login.html">Login</a></li>
+				<li><a id="cart-link" class="cart-link" href="carrito.html" hidden>🛒 <span id="cart-count">0</span></a></li>
+				<li><button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">🌓</button></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<main>
+	<section class="hero">
+		<div class="container">
+			<h1>Computadoras de alto rendimiento para todos</h1>
+			<p>Armadas y listas para trabajar, estudiar y jugar. Envíos a todo el país.</p>
+			<a class="btn btn-primary" href="#productos">Ver productos</a>
+		</div>
+	</section>
+
+	<section id="productos" class="products container">
+		<h2>Destacados</h2>
+		<div class="grid">
+			<article class="card">
+				<img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80" alt="PC Gamer RGB">
+				<h3>PC Gamer RGB</h3>
+				<p>Ryzen 5, 16GB RAM, RTX 3060, SSD 1TB NVMe</p>
+				<div class="price-row">
+					<span class="price">$1,299</span>
+					<button class="btn add-to-cart" data-name="PC Gamer RGB">Agregar</button>
+				</div>
+			</article>
+			<article class="card">
+				<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80" alt="Ultrabook Pro 14">
+				<h3>Ultrabook Pro 14"</h3>
+				<p>Intel i7, 16GB RAM, Iris Xe, SSD 512GB</p>
+				<div class="price-row">
+					<span class="price">$999</span>
+					<button class="btn add-to-cart" data-name="Ultrabook Pro 14">Agregar</button>
+				</div>
+			</article>
+			<article class="card">
+				<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800&q=80" alt="PC Oficina Compacta">
+				<h3>PC Oficina Compacta</h3>
+				<p>Intel i5, 8GB RAM, UHD, SSD 512GB</p>
+				<div class="price-row">
+					<span class="price">$599</span>
+					<button class="btn add-to-cart" data-name="PC Oficina Compacta">Agregar</button>
+				</div>
+			</article>
+		</div>
+	</section>
+</main>
+
+<footer class="site-footer">
+	<div class="container footer-grid">
+		<div>
+			<h4>TechNova</h4>
+			<p>Tu partner en tecnología. Garantía y soporte en todos nuestros equipos.</p>
+		</div>
+		<div>
+			<h4>Enlaces</h4>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</div>
+		<div>
+			<h4>Contacto</h4>
+			<ul class="contact-list">
+				<li>+593 99 999 9999</li>
+				<li>ventas@technova.com</li>
+				<li>Quito, Ecuador</li>
+			</ul>
+		</div>
+	</div>
+	<div class="container small">© <span id="year"></span> TechNova. Todos los derechos reservados.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
+

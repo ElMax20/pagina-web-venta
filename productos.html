@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechNova - Gestión de productos</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+	<div class="container nav-container">
+		<a class="logo" href="index.html">TechNova</a>
+		<button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+		<nav class="site-nav" data-nav>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+				<li><a id="auth-link" href="login.html">Login</a></li>
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<main class="container">
+	<section class="page-header">
+		<h1>Gestión de productos</h1>
+		<p>Añade y administra productos de la tienda.</p>
+	</section>
+
+	<section class="grid">
+		<article class="card">
+			<h3>Agregar producto</h3>
+			<form id="product-form" class="form-card" novalidate>
+				<div class="form-group">
+					<label for="pd-name">Nombre</label>
+					<input id="pd-name" name="name" type="text" required>
+					<small class="error" data-error-for="pd-name"></small>
+				</div>
+				<div class="form-group">
+					<label for="pd-price">Precio</label>
+					<input id="pd-price" name="price" type="number" step="0.01" min="0" required>
+					<small class="error" data-error-for="pd-price"></small>
+				</div>
+				<div class="form-group">
+					<label for="pd-desc">Descripción</label>
+					<textarea id="pd-desc" name="desc" rows="3" required></textarea>
+					<small class="error" data-error-for="pd-desc"></small>
+				</div>
+				<div class="form-group">
+					<label for="pd-img">Imagen (URL)</label>
+					<input id="pd-img" name="img" type="url" placeholder="https://...">
+					<small class="error" data-error-for="pd-img"></small>
+				</div>
+				<button class="btn btn-primary" type="submit">Guardar producto</button>
+				<small class="success" id="pd-success" hidden>Producto agregado.</small>
+			</form>
+		</article>
+		<article class="card">
+			<h3>Productos</h3>
+			<div id="products-admin-list" class="grid" style="grid-template-columns:1fr;gap:10px"></div>
+		</article>
+	</section>
+</main>
+
+<footer class="site-footer">
+	<div class="container footer-grid">
+		<div>
+			<h4>TechNova</h4>
+			<p>Tu partner en tecnología. Garantía y soporte en todos nuestros equipos.</p>
+		</div>
+		<div>
+			<h4>Enlaces</h4>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="servicios.html">Servicios</a></li>
+				<li><a href="quienes-somos.html">Quienes somos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+			</ul>
+		</div>
+		<div>
+			<h4>Contacto</h4>
+			<ul class="contact-list">
+				<li>+593 99 999 9999</li>
+				<li>ventas@technova.com</li>
+				<li>Quito, Ecuador</li>
+			</ul>
+		</div>
+	</div>
+	<div class="container small">© <span id="year"></span> TechNova. Todos los derechos reservados.</div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
+
